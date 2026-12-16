@@ -12,6 +12,15 @@ python3 -m http.server 8000
 
 Open http://localhost:8000 in your browser.
 
+## Publish with GitHub Pages
+
+This repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`.
+
+1. Open **Settings → Pages** in the repository.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. GitHub Actions will deploy the site after each push to `main`.
+4. Once the workflow succeeds, the public site URL appears in the workflow run and in the Pages settings.
+
 ## Customize before using for a client
 
 Search `index.html` for the demo business details and replace them with client-approved information:
@@ -25,9 +34,9 @@ Search `index.html` for the demo business details and replace them with client-a
 
 The sample phone number, email address, business name, and service copy are placeholders. Do not publish them as if they belong to a real business.
 
-## Publishing
+## Other hosting options
 
-This is a static HTML site and can be deployed to a static hosting provider such as GitHub Pages or Cloudflare Pages. Configure the hosting account with the site owner and confirm current provider terms and limits before promising a hosting arrangement. The client should own their domain and hosting account, with access shared as needed.
+This is a static HTML site and can also be deployed to a static hosting provider such as Cloudflare Pages. Confirm current provider terms and limits before promising a hosting arrangement. The client should own their domain and hosting account, with access shared as needed.
 
 ## Maintenance scope
 
